@@ -1,0 +1,17 @@
+# Environment & secrets
+.env
+*.local
+
+# Uploaded visitor files & runtime databases
+public/uploads/*
+!public/uploads/.gitkeep
+database/*.sqlite
+database/*.sqlite-wal
+database/*.sqlite-shm
+database/*.db
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+vendor/
